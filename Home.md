@@ -1,4 +1,4 @@
-Specification of adding and editing content
+Standard of adding and editing content
 
 
 ####1. All the developers must be famous android developers.
